@@ -255,6 +255,7 @@ opciones_mx = [
     "KOFUBL.MX",
     "KIMBERA.MX",
     "GFINBURO.MX",
+    "KIMBERA.MX"
     "GENTERA.MX",
     "PINFRA.MX",
     "ALFAA.MX",

@@ -40,8 +40,8 @@ COLORSCALE_AZUL = [[0.0, "#C9DAEA"], [1.0, AZUL]]  # Sharpe: azul claro -> oscur
 _tpl = go.layout.Template(pio.templates["plotly_white"])
 _tpl.layout.update(
     colorway=[AZUL, VERDE, AMBAR, ROJO, GRIS, "#4C8FC7", "#8E6BBF", "#2BA3A3"],
-    font=dict(family="Source Sans Pro, Segoe UI, Arial, sans-serif", size=18, color="#1F2937"),
-    title=dict(font=dict(size=20, color="#1F2937"), x=0.0, xanchor="left"),
+    font=dict(family="Source Sans Pro, Segoe UI, Arial, sans-serif", size=13, color="#1F2937"),
+    title=dict(font=dict(size=15, color="#1F2937"), x=0.0, xanchor="left"),
     xaxis=dict(gridcolor="#E8ECF2", linecolor="#CBD2DC", zeroline=False),
     yaxis=dict(gridcolor="#E8ECF2", linecolor="#CBD2DC", zeroline=False),
     plot_bgcolor="white",
